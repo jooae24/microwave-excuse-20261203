@@ -12,6 +12,8 @@ The program validates the line against the 280-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (squarely the microwave's excuse for spinning without heating, funny on first read, single line, appliance's own voice, light and kitchen-friendly). The "very committed carousel" variant lost on voice — it explains the joke instead of speaking as the microwave — and the "heat called in sick, I do the PR" variant lost on punch, its second clause doing the work; the plate-still-believes line won on a fresh image with the twist in the last words.
 
+A second pass rewrote the line as a single sentence and added a one-sentence guard to main.ts.
+
 ## Run it
 
 ```sh
