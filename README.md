@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/jooae24/microwave-excuse-20261203/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 [![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/jooae24/microwave-excuse-20261203/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-My entry for the "The Microwave's Best Excuse" competition on make.fun — the excuse a microwave gives when the food comes out cold but the plate has been turning the whole time. The heating element quit, nobody told the plate, and the plate still believes in us.
+My entry for the "The Microwave's Best Excuse" competition on make.fun — the excuse a microwave gives when the food comes out cold but the plate has been turning the whole time. The heating element quit, nobody told the plate — which still believes in us.
 
 The program validates the line against the 280-character limit and writes it to `entry.txt`.
 
